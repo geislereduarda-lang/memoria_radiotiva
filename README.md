@@ -1,5 +1,10 @@
 # ☢ Memória Radioativa
 
+## 📝 Créditos
+
+- Projeto educacional gerado com o apoio do professor Vinícius Bortolini (1279203)
+- Eduarda Geisler 3º Ti IFPR
+- 
 > **Projeto educacional** desenvolvido para fins de ensino e aprendizagem.
 > Não tem finalidade comercial.
 
@@ -66,8 +71,3 @@ Para personalizar uma peça, edite a lista no começo do `lib/main.dart`:
 ```dart
 Personagem('Nome', 'Atitude', '🙂', kCiano),
 ```
-
-## 📝 Créditos
-
-- Projeto educacional gerado com o apoio do Claude (Anthropic).
-- Autor(es) / turma / instituição: *preencha aqui*.
